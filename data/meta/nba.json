@@ -1,12 +1,12 @@
 {
-  "last_attempt_utc": "2026-11-26T20:00:12+00:00",
+  "last_attempt_utc": "2026-12-01T05:30:14+00:00",
   "seasons": {
     "2026-27 Regular Season": {
-      "rows": 6033,
+      "rows": 6730,
       "first_game": "2026-10-20",
-      "last_game": "2026-11-25"
+      "last_game": "2026-11-30"
     }
   },
-  "last_success_utc": "2026-11-26T20:00:12+00:00",
+  "last_success_utc": "2026-12-01T05:30:14+00:00",
   "last_error": null
 }
