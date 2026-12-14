@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-13T15:45:10+00:00",
+  "last_attempt_utc": "2026-12-14T02:27:13+00:00",
   "seasons": {
     "2020": {
       "rows": 5990,
@@ -32,11 +32,11 @@
       "last_game": "2026-02-08"
     },
     "2026": {
-      "rows": 4424,
+      "rows": 4708,
       "first_game": "2026-09-09",
-      "last_game": "2026-12-10"
+      "last_game": "2026-12-13"
     }
   },
-  "last_success_utc": "2026-12-13T15:45:10+00:00",
+  "last_success_utc": "2026-12-14T02:27:13+00:00",
   "last_error": null
 }
