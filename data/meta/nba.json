@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-25T03:49:37+00:00",
+  "last_attempt_utc": "2026-12-25T12:19:22+00:00",
   "seasons": {
     "2026-27 Regular Season": {
       "rows": 9956,
@@ -7,6 +7,6 @@
       "last_game": "2026-12-23"
     }
   },
-  "last_success_utc": "2026-12-25T03:49:37+00:00",
+  "last_success_utc": "2026-12-25T12:19:22+00:00",
   "last_error": null
 }
